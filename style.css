@@ -1,0 +1,6 @@
+body { font-family: sans-serif; text-align: center; background: #f9f4ff; }
+.duel { display: flex; justify-content: center; gap: 20px; flex-wrap: wrap; margin-top: 30px; }
+.video { width: 45%; background: white; padding: 10px; border-radius: 12px; }
+video { width: 100%; border-radius: 8px; }
+button { width: 100%; margin-top: 10px; padding: 10px; border-radius: 8px; border: none; background: #ff69b4; color: white; font-weight: bold; cursor: pointer; }
+
